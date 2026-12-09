@@ -3838,5 +3838,29 @@
     "unresolved": 0,
     "cancel_rate_pct": 0.0,
     "observed_at": "2026-12-09T18:00:37.194502+09:00"
+  },
+  "2026-12-09T16:00:00+09:00|departure": {
+    "window_end": "2026-12-09T20:00:00+09:00",
+    "planned": 110,
+    "completed_confirmed": 109,
+    "cancelled_confirmed": 0,
+    "delayed_unconfirmed": 1,
+    "pending": 0,
+    "unknown_status": 0,
+    "unresolved": 1,
+    "cancel_rate_pct": 0.0,
+    "observed_at": "2026-12-09T21:30:05.046396+09:00"
+  },
+  "2026-12-09T16:00:00+09:00|arrival": {
+    "window_end": "2026-12-09T20:00:00+09:00",
+    "planned": 139,
+    "completed_confirmed": 139,
+    "cancelled_confirmed": 0,
+    "delayed_unconfirmed": 0,
+    "pending": 0,
+    "unknown_status": 0,
+    "unresolved": 0,
+    "cancel_rate_pct": 0.0,
+    "observed_at": "2026-12-09T21:30:05.046396+09:00"
   }
 }
