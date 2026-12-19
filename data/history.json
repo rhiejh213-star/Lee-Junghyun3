@@ -1,28 +1,4 @@
 {
-  "2026-11-19T08:00:00+09:00|departure": {
-    "window_end": "2026-11-19T12:00:00+09:00",
-    "planned": 143,
-    "completed_confirmed": 142,
-    "cancelled_confirmed": 0,
-    "delayed_unconfirmed": 1,
-    "pending": 0,
-    "unknown_status": 0,
-    "unresolved": 1,
-    "cancel_rate_pct": 0.0,
-    "observed_at": "2026-11-19T12:52:05.639565+09:00"
-  },
-  "2026-11-19T08:00:00+09:00|arrival": {
-    "window_end": "2026-11-19T12:00:00+09:00",
-    "planned": 61,
-    "completed_confirmed": 61,
-    "cancelled_confirmed": 0,
-    "delayed_unconfirmed": 0,
-    "pending": 0,
-    "unknown_status": 0,
-    "unresolved": 0,
-    "cancel_rate_pct": 0.0,
-    "observed_at": "2026-11-19T12:52:05.639565+09:00"
-  },
   "2026-11-19T12:00:00+09:00|departure": {
     "window_end": "2026-11-19T16:00:00+09:00",
     "planned": 126,
@@ -3550,5 +3526,29 @@
     "unresolved": 0,
     "cancel_rate_pct": 0.0,
     "observed_at": "2026-12-19T07:39:50.217033+09:00"
+  },
+  "2026-12-19T04:00:00+09:00|departure": {
+    "window_end": "2026-12-19T08:00:00+09:00",
+    "planned": 52,
+    "completed_confirmed": 52,
+    "cancelled_confirmed": 0,
+    "delayed_unconfirmed": 0,
+    "pending": 0,
+    "unknown_status": 0,
+    "unresolved": 0,
+    "cancel_rate_pct": 0.0,
+    "observed_at": "2026-12-19T10:55:47.184518+09:00"
+  },
+  "2026-12-19T04:00:00+09:00|arrival": {
+    "window_end": "2026-12-19T08:00:00+09:00",
+    "planned": 113,
+    "completed_confirmed": 113,
+    "cancelled_confirmed": 0,
+    "delayed_unconfirmed": 0,
+    "pending": 0,
+    "unknown_status": 0,
+    "unresolved": 0,
+    "cancel_rate_pct": 0.0,
+    "observed_at": "2026-12-19T10:55:47.184518+09:00"
   }
 }
