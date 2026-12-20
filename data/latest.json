@@ -2,38 +2,38 @@
   "airport": "ICN",
   "scope": "international_passenger",
   "source": "IIAC official statusOfAllFltDeOdp API; scheduled-time query",
-  "as_of": "2026-12-20T18:04:47.237656+09:00",
-  "window_start": "2026-12-20T12:00:00+09:00",
-  "window_end": "2026-12-20T16:00:00+09:00",
+  "as_of": "2026-12-21T00:58:14.219966+09:00",
+  "window_start": "2026-12-20T20:00:00+09:00",
+  "window_end": "2026-12-21T00:00:00+09:00",
   "quality": "STATUS_CLASSIFIED",
   "directions": {
     "departure": {
-      "planned": 139,
-      "completed_confirmed": 139,
-      "cancelled_confirmed": 0,
+      "planned": 86,
+      "completed_confirmed": 85,
+      "cancelled_confirmed": 1,
       "delayed_unconfirmed": 0,
       "pending": 0,
       "unknown_status": 0,
       "unresolved": 0,
-      "cancel_rate_pct": 0.0,
-      "observed_at": "2026-12-20T18:04:47.237656+09:00",
+      "cancel_rate_pct": 1.16,
+      "observed_at": "2026-12-21T00:58:14.219966+09:00",
       "reference_7d_avg": null,
       "delta_7d_pct": null,
-      "baseline_days": 3
+      "baseline_days": 4
     },
     "arrival": {
-      "planned": 134,
-      "completed_confirmed": 134,
+      "planned": 87,
+      "completed_confirmed": 87,
       "cancelled_confirmed": 0,
       "delayed_unconfirmed": 0,
       "pending": 0,
       "unknown_status": 0,
       "unresolved": 0,
       "cancel_rate_pct": 0.0,
-      "observed_at": "2026-12-20T18:04:47.237656+09:00",
+      "observed_at": "2026-12-21T00:58:14.219966+09:00",
       "reference_7d_avg": null,
       "delta_7d_pct": null,
-      "baseline_days": 3
+      "baseline_days": 4
     }
   },
   "limitations": [
