@@ -1,52 +1,4 @@
 {
-  "2026-11-29T08:00:00+09:00|departure": {
-    "window_end": "2026-11-29T12:00:00+09:00",
-    "planned": 151,
-    "completed_confirmed": 148,
-    "cancelled_confirmed": 0,
-    "delayed_unconfirmed": 3,
-    "pending": 0,
-    "unknown_status": 0,
-    "unresolved": 3,
-    "cancel_rate_pct": 0.0,
-    "observed_at": "2026-11-29T12:53:24.362840+09:00"
-  },
-  "2026-11-29T08:00:00+09:00|arrival": {
-    "window_end": "2026-11-29T12:00:00+09:00",
-    "planned": 60,
-    "completed_confirmed": 59,
-    "cancelled_confirmed": 0,
-    "delayed_unconfirmed": 1,
-    "pending": 0,
-    "unknown_status": 0,
-    "unresolved": 1,
-    "cancel_rate_pct": 0.0,
-    "observed_at": "2026-11-29T12:53:24.362840+09:00"
-  },
-  "2026-11-29T12:00:00+09:00|departure": {
-    "window_end": "2026-11-29T16:00:00+09:00",
-    "planned": 132,
-    "completed_confirmed": 131,
-    "cancelled_confirmed": 0,
-    "delayed_unconfirmed": 1,
-    "pending": 0,
-    "unknown_status": 0,
-    "unresolved": 1,
-    "cancel_rate_pct": 0.0,
-    "observed_at": "2026-11-29T17:12:39.941308+09:00"
-  },
-  "2026-11-29T12:00:00+09:00|arrival": {
-    "window_end": "2026-11-29T16:00:00+09:00",
-    "planned": 128,
-    "completed_confirmed": 128,
-    "cancelled_confirmed": 0,
-    "delayed_unconfirmed": 0,
-    "pending": 0,
-    "unknown_status": 0,
-    "unresolved": 0,
-    "cancel_rate_pct": 0.0,
-    "observed_at": "2026-11-29T17:12:39.941308+09:00"
-  },
   "2026-11-29T16:00:00+09:00|departure": {
     "window_end": "2026-11-29T20:00:00+09:00",
     "planned": 115,
@@ -2782,5 +2734,29 @@
     "unresolved": 0,
     "cancel_rate_pct": 0.0,
     "observed_at": "2026-12-29T06:23:45.974198+09:00"
+  },
+  "2026-12-29T08:00:00+09:00|departure": {
+    "window_end": "2026-12-29T12:00:00+09:00",
+    "planned": 158,
+    "completed_confirmed": 158,
+    "cancelled_confirmed": 0,
+    "delayed_unconfirmed": 0,
+    "pending": 0,
+    "unknown_status": 0,
+    "unresolved": 0,
+    "cancel_rate_pct": 0.0,
+    "observed_at": "2026-12-29T13:34:36.392439+09:00"
+  },
+  "2026-12-29T08:00:00+09:00|arrival": {
+    "window_end": "2026-12-29T12:00:00+09:00",
+    "planned": 74,
+    "completed_confirmed": 73,
+    "cancelled_confirmed": 0,
+    "delayed_unconfirmed": 1,
+    "pending": 0,
+    "unknown_status": 0,
+    "unresolved": 1,
+    "cancel_rate_pct": 0.0,
+    "observed_at": "2026-12-29T13:34:36.392439+09:00"
   }
 }
